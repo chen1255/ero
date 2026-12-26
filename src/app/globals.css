@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #faf9f6;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3f1ec;
+  --bg-elevated: #edeae2;
+  --ink-primary: #141413;
+  --ink-secondary: #54534e;
+  --ink-muted: #87857e;
+  --border-hairline: #e6e3dc;
+  --border-strong: #d2cec4;
+  --accent-live: #0f6b4a;
+  --accent-live-bg: #ebf6f1;
+  --accent-warn: #b45309;
+  --accent-warn-bg: #fef5e7;
+  --accent-danger: #b91c1c;
+  --accent-danger-bg: #fef2f2;
+  --font-sans: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont,
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+}
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+html {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  min-height: 100vh;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes bidFlash {
+  0% {
+    background-color: #d7f2e5;
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.animate-bid-flash {
+  animation: bidFlash 1.4s ease-out;
+}
